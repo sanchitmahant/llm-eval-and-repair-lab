@@ -5,3 +5,6 @@ __pycache__/
 .env
 *.egg-info/
 .git-backup/
+
+.vercel
+.env*

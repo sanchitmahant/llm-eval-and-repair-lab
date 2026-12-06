@@ -4,6 +4,10 @@
 
 > Live Workbench: [https://llm-eval-and-repair-lab.vercel.app](https://llm-eval-and-repair-lab.vercel.app)
 
+![LLM Eval & Repair Lab Live Preview](assets/demo.gif)
+
+![LLM Eval & Structured Output Repair Lab Live Preview](assets/demo.gif)
+
 ---
 
 ## Why This Project Exists (Problem Statement)
