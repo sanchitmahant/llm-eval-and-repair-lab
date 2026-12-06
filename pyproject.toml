@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-eval-and-repair-lab"
+version = "1.0.0"
+description = "Self-healing Pydantic v2 structured-output repair loop, 24-case failure-taxonomy ablation bench, and LLM-as-a-Judge postmortem workbench."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "pydantic>=2.7.0",
+  "mcp>=1.2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
