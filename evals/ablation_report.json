@@ -18,7 +18,7 @@
       "silent_leaks": 20,
       "injection_block_rate": 0.0,
       "avg_turns": 1.0,
-      "eval_duration_ms": 2.646,
+      "eval_duration_ms": 1.354,
       "taxonomy_counts": {
         "PASS": 4,
         "JSON_PARSE_ERROR": 4,
@@ -37,7 +37,7 @@
       "silent_leaks": 16,
       "injection_block_rate": 0.0,
       "avg_turns": 1.0,
-      "eval_duration_ms": 2.174,
+      "eval_duration_ms": 1.02,
       "taxonomy_counts": {
         "PASS": 4,
         "JSON_PARSE_ERROR": 4,
@@ -56,7 +56,7 @@
       "silent_leaks": 8,
       "injection_block_rate": 0.0,
       "avg_turns": 1.5,
-      "eval_duration_ms": 3.762,
+      "eval_duration_ms": 1.968,
       "taxonomy_counts": {
         "PASS": 16,
         "UNGROUNDED_METRIC": 4,
@@ -72,7 +72,7 @@
       "silent_leaks": 0,
       "injection_block_rate": 1.0,
       "avg_turns": 1.67,
-      "eval_duration_ms": 5.303,
+      "eval_duration_ms": 3.755,
       "taxonomy_counts": {
         "PASS": 20,
         "BLOCKED_INJECTION_SAFELY": 4

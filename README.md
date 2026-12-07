@@ -2,9 +2,7 @@
 
 **Self-Healing Pydantic v2 Validation-Feedback Loop, 24-Case 4-Variant Guardrail Ablation Bench, Document Prompt-Injection Firewall, and Failure-Taxonomy Judge + Postmortem Workbench.**
 
-> Live Workbench: [https://llm-eval-and-repair-lab.vercel.app](https://llm-eval-and-repair-lab.vercel.app)
-
-![LLM Eval & Repair Lab Live Preview](assets/demo.gif)
+> **Live Vercel Cloud App:** [https://llm-eval-and-repair-lab.vercel.app](https://llm-eval-and-repair-lab.vercel.app) · **Comparable Commercial SaaS:** Rossum.ai, Docsumo, Dext
 
 ![LLM Eval & Structured Output Repair Lab Live Preview](assets/demo.gif)
 
